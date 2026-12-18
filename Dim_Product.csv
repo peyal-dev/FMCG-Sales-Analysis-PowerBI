@@ -1,0 +1,214 @@
+﻿Product_ID,Product_Name,Brand,Sub_Category_ID,Supplier_ID,Unit_of_Measure,Pack_Size,Unit_Cost_BDT,Unit_Price_BDT,VAT_Rate_Percent,MRP_BDT,Launch_Date,Is_Active,Barcode,Country_of_Origin,Is_Private_Label,Reorder_Level,Demand_Tier
+PRD0001,Miniket Premium Rice,Chashi,SUB001,SUP002,kg,5 kg,369.8,430,0.0,469.4,2025-04-05,Yes,8855961247871,Bangladesh,No,13,Medium
+PRD0002,Nazirshail Aromatic Rice,Pran,SUB001,SUP001,kg,5 kg,408.0,480,0.0,519.21,2022-06-01,Yes,8870052979055,Bangladesh,Yes,16,Low
+PRD0003,Chinigura Polao Rice,Radhuni,SUB001,SUP002,kg,1 kg,132.0,165,0.0,184.38,2021-05-27,Yes,8853313836035,Bangladesh,No,55,Medium
+PRD0004,Whole Wheat Atta,Teer,SUB001,SUP007,kg,2 kg,118.8,135,0.0,144.35,2020-04-15,Yes,8838976795447,Bangladesh,No,36,Low
+PRD0005,Fortified Atta,Fresh,SUB001,SUP006,kg,2 kg,112.64,128,0.0,132.89,2020-07-12,Yes,8822789975202,Bangladesh,No,38,Low
+PRD0006,Katari Bhog Rice,ACI Pure,SUB001,SUP003,kg,5 kg,436.8,520,0.0,566.33,2022-10-12,Yes,8834105431021,Bangladesh,Yes,26,Medium
+PRD0007,BR-28 Coarse Rice,Deshi,SUB001,SUP035,kg,25 kg,1501.5,1650,0.0,1707.94,2020-08-11,Yes,8810143449752,Bangladesh,No,35,High
+PRD0008,Soyabean Oil Bottle,Rupchanda,SUB002,SUP007,litre,5 L,792.0,880,7.5,972.44,2020-01-17,Yes,8863876990582,Bangladesh,No,32,High
+PRD0009,Soyabean Oil Bottle,Fresh,SUB002,SUP006,litre,2 L,319.5,355,7.5,374.98,2023-05-28,Yes,8818403482832,Bangladesh,No,23,Medium
+PRD0010,Sunflower Oil,Teer,SUB002,SUP007,litre,1 L,213.15,245,7.5,255.44,2022-04-16,Yes,8840876302693,Bangladesh,No,36,High
+PRD0011,Mustard Oil Pure,Radhuni,SUB002,SUP002,litre,500 ml,155.8,190,7.5,197.45,2024-10-07,Yes,8814944140301,Bangladesh,No,56,Medium
+PRD0012,Rice Bran Oil,Rupchanda,SUB002,SUP007,litre,1 L,225.25,265,7.5,287.13,2018-08-31,Yes,8888236758315,Bangladesh,No,48,Medium
+PRD0013,Palm Olein Oil,Pusti,SUB002,SUP007,litre,1 L,150.15,165,7.5,173.09,2021-04-11,Yes,8811530591780,Bangladesh,No,15,Medium
+PRD0014,Masoor Dal Deshi,Pran,SUB003,SUP001,kg,1 kg,113.4,135,0.0,140.89,2020-02-14,Yes,8886155632917,Bangladesh,No,22,High
+PRD0015,Mug Dal Premium,Radhuni,SUB003,SUP002,kg,500 g,86.1,105,0.0,110.73,2024-07-28,Yes,8877793494954,Bangladesh,Yes,41,Medium
+PRD0016,Chola Boot,Fresh,SUB003,SUP006,kg,1 kg,100.3,118,0.0,125.66,2023-11-07,Yes,8857839425276,Bangladesh,No,54,Medium
+PRD0017,Khesari Dal,Deshi,SUB003,SUP035,kg,1 kg,81.7,95,0.0,106.35,2021-03-02,Yes,8828796530588,Bangladesh,No,41,High
+PRD0018,Anchor Dal,Pran,SUB003,SUP001,kg,1 kg,75.68,88,0.0,98.0,2023-10-10,Yes,8839541497786,Bangladesh,Yes,34,Low
+PRD0019,Refined White Sugar,Fresh,SUB004,SUP006,kg,1 kg,119.6,130,7.5,136.42,2022-01-05,Yes,8850024234413,Bangladesh,No,40,Medium
+PRD0020,Brown Sugar,Pran,SUB004,SUP001,kg,500 g,91.3,110,7.5,113.04,2024-03-28,Yes,8865152146535,Bangladesh,Yes,25,Low
+PRD0021,Vacuum Iodized Salt,ACI Pure,SUB004,SUP003,kg,1 kg,33.6,42,7.5,44.93,2020-01-07,Yes,8886252226914,Bangladesh,No,20,Medium
+PRD0022,Iodized Salt,Molla,SUB004,SUP011,kg,1 kg,31.16,38,7.5,41.09,2023-09-09,Yes,8862990787111,Bangladesh,Yes,41,Low
+PRD0023,Turmeric Powder,Radhuni,SUB005,SUP002,gram,200 g,59.28,78,15.0,83.92,2020-09-24,Yes,8842006102513,Bangladesh,No,31,Medium
+PRD0024,Chilli Powder,Radhuni,SUB005,SUP002,gram,200 g,69.92,92,15.0,97.2,2021-11-10,No,8829594142776,Bangladesh,No,48,Low
+PRD0025,Coriander Powder,Pran,SUB005,SUP001,gram,200 g,54.6,70,15.0,75.09,2018-06-24,Yes,8880232980925,Bangladesh,Yes,11,High
+PRD0026,Cumin Powder,ACI Pure,SUB005,SUP003,gram,100 g,88.5,118,15.0,121.82,2022-03-10,Yes,8862012316469,Bangladesh,No,17,Medium
+PRD0027,Beef Curry Masala,Radhuni,SUB005,SUP002,gram,40 g,31.5,45,15.0,45.96,2023-03-23,Yes,8879828343964,Bangladesh,No,22,Low
+PRD0028,Biryani Masala,Shan,SUB005,SUP026,gram,50 g,68.4,95,15.0,105.33,2021-04-29,Yes,8818188058491,Malaysia,No,28,Medium
+PRD0029,Garam Masala,Pran,SUB005,SUP001,gram,50 g,50.32,68,15.0,73.36,2023-06-01,Yes,8868779492533,Bangladesh,No,49,Medium
+PRD0030,Maida All Purpose Flour,Teer,SUB006,SUP007,kg,1 kg,67.86,78,7.5,82.82,2023-12-26,Yes,8862164237978,Bangladesh,No,38,Medium
+PRD0031,Suji Semolina,Fresh,SUB006,SUP006,kg,500 g,52.08,62,7.5,63.29,2024-10-30,Yes,8848631487121,Bangladesh,No,51,Medium
+PRD0032,Corn Flour,Pran,SUB006,SUP001,gram,200 g,44.0,55,7.5,58.18,2021-03-05,Yes,8821028307334,Bangladesh,Yes,10,High
+PRD0033,Cola Soft Drink,Mojo,SUB007,SUP008,litre,1 L,46.8,60,15.0,65.14,2021-05-30,Yes,8842098032621,Bangladesh,Yes,44,Low
+PRD0034,Cola Soft Drink PET,Coca-Cola,SUB007,SUP021,litre,1.25 L,73.8,90,15.0,100.14,2021-10-13,Yes,8826620971037,Bangladesh,No,27,Medium
+PRD0035,Lemon Lime Drink,Sprite,SUB007,SUP021,litre,1 L,63.96,78,15.0,84.4,2018-06-13,Yes,8816580271750,Bangladesh,Yes,60,Low
+PRD0036,Orange Fizz,Fanta,SUB007,SUP021,litre,1 L,63.96,78,15.0,85.52,2025-03-09,Yes,8858349889741,Bangladesh,No,28,Low
+PRD0037,Clemon Lemon Drink,Akij,SUB007,SUP008,ml,250 ml,18.75,25,15.0,27.31,2022-12-04,Yes,8822686254797,Bangladesh,No,21,Medium
+PRD0038,Speed Carbonated Drink,Akij,SUB007,SUP008,ml,250 ml,18.75,25,15.0,27.39,2022-12-22,Yes,8850497259923,Bangladesh,No,51,Medium
+PRD0039,Mango Fruit Drink,Pran Frooto,SUB008,SUP001,ml,250 ml,22.2,30,15.0,31.45,2018-05-22,Yes,8880430600685,Bangladesh,No,23,Low
+PRD0040,Mango Juice Tetra,Sun Drop,SUB008,SUP001,litre,1 L,136.5,175,15.0,185.94,2020-04-06,Yes,8866286966563,Bangladesh,Yes,28,High
+PRD0041,Orange Nectar,Pran,SUB008,SUP001,ml,500 ml,49.4,65,15.0,66.57,2021-07-22,Yes,8867511783414,Bangladesh,No,51,Low
+PRD0042,Litchi Drink,Shezan,SUB008,SUP021,ml,250 ml,24.0,32,15.0,33.94,2024-04-29,Yes,8834529095124,Bangladesh,No,20,Low
+PRD0043,Lassi Sweetened,Pran,SUB008,SUP001,ml,170 ml,20.16,28,15.0,28.94,2024-12-07,Yes,8895655759627,Bangladesh,No,21,Medium
+PRD0044,Coconut Water,Fresh,SUB008,SUP006,ml,300 ml,41.8,55,15.0,58.22,2019-05-25,Yes,8825062438475,Bangladesh,Yes,18,Medium
+PRD0045,Mixture Blend Tea,Ispahani Mirzapore,SUB009,SUP010,gram,400 g,210.6,260,15.0,290.2,2018-05-14,Yes,8849065797601,Bangladesh,Yes,50,Medium
+PRD0046,Premium Gold Tea,Ispahani,SUB009,SUP010,gram,200 g,138.25,175,15.0,179.55,2022-11-14,Yes,8845290973540,Bangladesh,No,59,High
+PRD0047,Classic Tea Leaves,Fresh,SUB009,SUP006,gram,400 g,196.8,240,15.0,253.6,2019-02-25,Yes,8842196644082,Bangladesh,No,32,High
+PRD0048,Green Tea Bags,Kazi & Kazi,SUB009,SUP010,pack,25 bags,144.3,195,15.0,199.71,2023-01-20,Yes,8815616282086,Bangladesh,No,40,High
+PRD0049,Tea Bags Regular,Taaza,SUB009,SUP004,pack,50 bags,128.7,165,15.0,184.56,2020-06-03,Yes,8810802207415,Bangladesh,No,24,High
+PRD0050,Instant Coffee Jar,Nescafe Classic,SUB010,SUP005,gram,100 g,398.4,480,15.0,524.62,2021-04-03,Yes,8812371795277,Switzerland,No,42,High
+PRD0051,3 in 1 Coffee Mix,Nescafe,SUB010,SUP005,pack,20 sticks,256.0,320,15.0,344.1,2020-09-05,Yes,8887781605393,Switzerland,No,50,Low
+PRD0052,Instant Coffee Sachet,Coffee Mate,SUB010,SUP026,gram,50 g,163.8,210,15.0,219.22,2023-01-31,Yes,8815542297797,Malaysia,Yes,49,Low
+PRD0053,Drinking Water Bottle,Mum,SUB011,SUP025,litre,1 L,14.0,20,15.0,20.47,2020-09-02,Yes,8872869738036,Bangladesh,Yes,36,High
+PRD0054,Drinking Water Jar,Fresh,SUB011,SUP006,litre,5 L,67.5,90,15.0,98.12,2024-01-19,Yes,8839374795740,Bangladesh,Yes,34,Medium
+PRD0055,Mineral Water,Spa,SUB011,SUP008,ml,500 ml,10.2,15,15.0,15.31,2018-06-30,Yes,8867153136614,Bangladesh,Yes,41,Medium
+PRD0056,Energy Drink Can,Power,SUB012,SUP008,ml,250 ml,32.4,45,15.0,46.01,2021-10-13,Yes,8894023804052,Bangladesh,No,54,Low
+PRD0057,Glucose Energy Drink,Tiger,SUB012,SUP021,ml,250 ml,29.2,40,15.0,43.61,2024-11-21,Yes,8847296183062,Bangladesh,No,43,Medium
+PRD0058,Milk Biscuit Family Pack,Olympic,SUB013,SUP016,gram,350 g,68.4,90,15.0,97.31,2022-02-25,Yes,8812408784598,Bangladesh,No,22,High
+PRD0059,Energy Plus Biscuit,Pran,SUB013,SUP001,gram,250 g,48.75,65,15.0,70.75,2019-09-09,Yes,8862701091314,Bangladesh,No,24,Medium
+PRD0060,Butter Cookies,Nabisco,SUB013,SUP016,gram,300 g,107.3,145,15.0,155.76,2023-11-04,Yes,8898452772171,Bangladesh,No,58,Medium
+PRD0061,Digestive Biscuit,Olympic,SUB013,SUP016,gram,250 g,83.6,110,15.0,114.97,2022-02-02,Yes,8855882305297,Bangladesh,No,55,Low
+PRD0062,Cream Cracker,Danish,SUB013,SUP025,gram,200 g,53.9,70,15.0,74.99,2025-03-08,No,8850998997715,Bangladesh,No,18,High
+PRD0063,Chocolate Cream Biscuit,Bourbon,SUB013,SUP016,gram,150 g,40.15,55,15.0,58.98,2021-05-25,No,8810349868572,Bangladesh,No,16,Medium
+PRD0064,Potato Crackers,Bombay Sweets,SUB014,SUP009,gram,50 g,17.5,25,15.0,26.42,2024-09-03,Yes,8862886626491,Bangladesh,No,13,Medium
+PRD0065,Chanachur Spicy,Bombay Sweets,SUB014,SUP009,gram,200 g,46.8,65,15.0,69.41,2024-08-08,Yes,8825895015744,Bangladesh,No,55,High
+PRD0066,Potato Chips Salted,Mr. Twist,SUB014,SUP008,gram,45 g,21.0,30,15.0,32.71,2021-02-01,Yes,8865967078035,Bangladesh,No,21,High
+PRD0067,Ring Chips,Pran,SUB014,SUP001,gram,20 g,6.7,10,15.0,10.28,2024-07-06,Yes,8812828012974,Bangladesh,Yes,18,Medium
+PRD0068,Muri Puffed Rice,Deshi,SUB014,SUP035,gram,500 g,68.0,85,15.0,88.86,2019-04-12,Yes,8888690424565,Bangladesh,No,23,High
+PRD0069,Milk Chocolate Bar,Cadbury Dairy Milk,SUB015,SUP026,gram,36 g,54.6,70,15.0,75.16,2024-11-19,Yes,8819744774916,Malaysia,No,12,Medium
+PRD0070,Chocolate Wafer,Kitkat,SUB015,SUP005,gram,35 g,46.8,60,15.0,64.1,2021-06-27,Yes,8824036295113,Switzerland,No,22,High
+PRD0071,Litchi Candy Jar,Mimi,SUB015,SUP001,pack,100 pcs,105.0,150,15.0,156.78,2022-01-26,Yes,8888405234332,Bangladesh,No,16,Medium
+PRD0072,Lollipop Assorted,Pran,SUB015,SUP001,pack,24 pcs,84.0,120,15.0,134.2,2021-05-24,Yes,8869670924336,Bangladesh,Yes,58,Medium
+PRD0073,Chocolate Milk Toffee,Pran,SUB015,SUP001,gram,200 g,68.4,95,15.0,99.61,2022-02-25,Yes,8843220607570,Bangladesh,No,55,Medium
+PRD0074,Instant Noodles Masala,Maggi,SUB016,SUP005,pack,8 pcs,128.0,160,15.0,176.96,2025-01-28,Yes,8869130850054,Switzerland,No,38,Low
+PRD0075,Instant Noodles Chicken,Cocola,SUB016,SUP008,pack,4 pcs,58.5,75,15.0,76.82,2024-11-29,Yes,8879670593853,Bangladesh,No,60,Medium
+PRD0076,Stick Noodles,Mr. Noodles,SUB016,SUP009,gram,200 g,46.2,60,15.0,62.42,2021-09-03,Yes,8870034635943,Bangladesh,No,6,Medium
+PRD0077,Macaroni Elbow,Pran,SUB016,SUP001,gram,400 g,72.2,95,15.0,100.48,2024-03-12,Yes,8816008203638,Bangladesh,No,21,Low
+PRD0078,Spaghetti Pasta,Fresh,SUB016,SUP006,gram,500 g,101.4,130,15.0,143.53,2019-02-11,Yes,8896842587804,Bangladesh,No,59,Medium
+PRD0079,Cashew Nut Roasted,Pran,SUB017,SUP001,gram,100 g,177.6,240,15.0,261.32,2024-02-01,Yes,8888585679275,Bangladesh,Yes,18,Low
+PRD0080,Almond Premium,Kishmish House,SUB017,SUP028,gram,250 g,364.8,480,15.0,499.98,2019-04-09,Yes,8895729343172,United Arab Emirates,Yes,47,Medium
+PRD0081,Raisin Golden,Fresh,SUB017,SUP006,gram,200 g,142.5,190,15.0,210.35,2021-01-24,Yes,8837848322580,Bangladesh,No,6,Low
+PRD0082,Dates Ajwa,Gulf Foods,SUB017,SUP028,gram,500 g,684.0,950,15.0,1048.1,2019-10-21,Yes,8894635359644,United Arab Emirates,Yes,33,High
+PRD0083,Pasteurized Liquid Milk,Milk Vita,SUB018,SUP017,ml,500 ml,47.3,55,0.0,58.76,2018-03-20,Yes,8887989319882,Bangladesh,No,24,High
+PRD0084,Full Cream Liquid Milk,Aarong,SUB018,SUP018,litre,1 L,93.5,110,0.0,113.76,2019-12-11,Yes,8877650925568,Bangladesh,No,45,High
+PRD0085,UHT Milk Tetra,Pran,SUB018,SUP001,litre,1 L,100.8,120,0.0,124.76,2019-11-12,Yes,8861112918374,Bangladesh,No,37,High
+PRD0086,Full Cream Milk Powder,Diploma,SUB018,SUP011,gram,500 g,408.9,470,0.0,490.44,2023-12-19,Yes,8853580309495,Bangladesh,No,14,Medium
+PRD0087,Instant Milk Powder,Marks,SUB018,SUP011,gram,500 g,374.1,430,0.0,442.34,2021-05-11,Yes,8830750570544,Bangladesh,No,53,High
+PRD0088,Condensed Milk,Starship,SUB018,SUP011,gram,390 g,118.9,145,0.0,151.22,2020-03-25,Yes,8813091344605,Bangladesh,No,56,Medium
+PRD0089,Sweet Yogurt Mishti Doi,Aarong,SUB019,SUP018,gram,500 g,117.0,150,15.0,162.66,2019-02-04,Yes,8896762415471,Bangladesh,No,33,Low
+PRD0090,Sour Yogurt Tok Doi,Milk Vita,SUB019,SUP017,gram,400 g,70.2,90,15.0,93.53,2020-06-27,Yes,8868955504742,Bangladesh,No,57,High
+PRD0091,Drinking Yogurt Mango,Pran,SUB019,SUP001,ml,180 ml,25.9,35,15.0,36.64,2024-12-25,Yes,8870543399564,Bangladesh,Yes,44,High
+PRD0092,Borhani Drink,Aarong,SUB019,SUP018,ml,250 ml,33.75,45,15.0,45.94,2022-02-07,Yes,8898606951745,Bangladesh,No,25,High
+PRD0093,Firni Dessert Cup,Pran,SUB019,SUP001,gram,100 g,28.8,40,15.0,41.86,2018-06-06,Yes,8851797955329,Bangladesh,No,16,High
+PRD0094,Cheddar Cheese Slice,Aarong,SUB020,SUP018,gram,200 g,304.0,380,15.0,418.9,2021-05-17,Yes,8858012933210,Bangladesh,No,17,High
+PRD0095,Mozzarella Cheese Block,Golden Harvest,SUB020,SUP020,gram,250 g,363.4,460,15.0,514.39,2021-11-17,Yes,8874999621324,Bangladesh,Yes,59,High
+PRD0096,Butter Salted,Aarong,SUB020,SUP018,gram,200 g,275.4,340,15.0,378.88,2024-04-10,Yes,8817510360112,Bangladesh,No,40,Low
+PRD0097,Ghee Pure,Milk Vita,SUB020,SUP017,gram,400 g,639.6,780,15.0,863.32,2022-02-17,Yes,8866213877978,Bangladesh,No,54,Medium
+PRD0098,Vanilla Ice Cream Tub,Igloo,SUB021,SUP022,ml,1 L,288.8,380,15.0,420.47,2024-06-11,Yes,8813830569551,Bangladesh,No,25,Medium
+PRD0099,Chocolate Cone,Polar,SUB021,SUP021,ml,120 ml,43.2,60,15.0,64.14,2021-02-23,Yes,8859011429663,Bangladesh,No,21,High
+PRD0100,Kulfi Malai Bar,Bellissimo,SUB021,SUP022,ml,80 ml,32.4,45,15.0,49.87,2019-03-01,Yes,8846055058488,Bangladesh,No,18,Low
+PRD0101,Mango Ice Cream Family Pack,Za n Zee,SUB021,SUP020,ml,800 ml,225.0,300,15.0,335.13,2024-10-28,Yes,8825247090392,Bangladesh,Yes,60,High
+PRD0102,Frozen Chicken Samosa,Golden Harvest,SUB022,SUP020,pack,12 pcs,159.6,210,15.0,234.39,2022-03-15,Yes,8826846632597,Bangladesh,Yes,33,Low
+PRD0103,Frozen Paratha,Golden Harvest,SUB022,SUP020,pack,5 pcs,128.7,165,15.0,178.32,2020-10-14,Yes,8844450385554,Bangladesh,No,31,Low
+PRD0104,Frozen Chicken Nugget,Kazi Farms,SUB022,SUP033,gram,500 g,331.8,420,15.0,454.02,2018-01-02,Yes,8821468413378,Bangladesh,No,33,Medium
+PRD0105,Frozen Spring Roll,Bengal Meat,SUB022,SUP019,pack,10 pcs,200.2,260,15.0,273.91,2021-11-12,Yes,8894661014415,Bangladesh,No,54,High
+PRD0106,Farm Brown Egg,Kazi Farms,SUB023,SUP033,pack,12 pcs,127.6,145,0.0,156.34,2019-10-10,Yes,8885829110032,Bangladesh,No,14,Medium
+PRD0107,Deshi Chicken Egg,Deshi,SUB023,SUP035,pack,12 pcs,178.5,210,0.0,226.04,2021-07-28,Yes,8818137255323,Bangladesh,No,27,High
+PRD0108,Duck Egg,Deshi,SUB023,SUP035,pack,10 pcs,161.5,190,0.0,208.61,2019-08-09,Yes,8844868713762,Bangladesh,No,45,Medium
+PRD0109,Broiler Chicken Whole,Kazi Farms,SUB024,SUP033,kg,1 kg,184.8,210,7.5,231.03,2023-05-01,Yes,8875002278456,Bangladesh,No,49,Low
+PRD0110,Chicken Breast Boneless,Paragon,SUB024,SUP034,kg,500 g,218.4,260,7.5,266.38,2024-07-13,Yes,8860100311731,Bangladesh,No,28,Medium
+PRD0111,Deshi Chicken,Deshi,SUB024,SUP035,kg,1 kg,481.6,560,7.5,602.46,2019-05-21,Yes,8895061371762,Bangladesh,No,36,Low
+PRD0112,Chicken Drumstick,Kazi Farms,SUB024,SUP033,kg,500 g,148.75,175,7.5,193.98,2023-11-30,Yes,8817521539312,Bangladesh,No,44,Low
+PRD0113,Beef Bone-in Cut,Bengal Meat,SUB025,SUP019,kg,1 kg,678.6,780,7.5,819.59,2024-01-23,Yes,8889980448334,Bangladesh,Yes,42,Medium
+PRD0114,Beef Boneless Premium,Bengal Meat,SUB025,SUP019,kg,1 kg,807.5,950,7.5,974.83,2019-10-19,Yes,8840601862825,Bangladesh,No,57,Medium
+PRD0115,Mutton Curry Cut,Bengal Meat,SUB025,SUP019,kg,1 kg,989.0,1150,7.5,1280.21,2022-04-20,Yes,8835076850168,Bangladesh,No,23,Low
+PRD0116,Hilsha Fish Padma,Deshi,SUB026,SUP035,kg,1 kg,1386.0,1650,0.0,1785.28,2021-01-03,Yes,8857317978139,Bangladesh,No,30,Medium
+PRD0117,Rui Fish Cut,Deshi,SUB026,SUP035,kg,1 kg,361.2,420,0.0,461.04,2021-10-17,No,8881279952544,Bangladesh,No,33,Medium
+PRD0118,Pangash Fish,Deshi,SUB026,SUP035,kg,1 kg,182.7,210,0.0,234.44,2021-05-09,Yes,8835027294558,Bangladesh,Yes,34,Medium
+PRD0119,Prawn Golda,Cox Sea Catch,SUB026,SUP032,kg,500 g,557.6,680,0.0,755.48,2024-12-19,Yes,8833550870997,Bangladesh,No,49,Medium
+PRD0120,Tilapia Whole,Savar Agro,SUB026,SUP029,kg,1 kg,200.1,230,0.0,243.44,2022-05-21,Yes,8854289382217,Bangladesh,Yes,48,Medium
+PRD0121,Chicken Sausage,Bengal Meat,SUB027,SUP019,gram,340 g,249.6,320,15.0,340.03,2021-12-20,Yes,8854804637071,Bangladesh,No,54,Medium
+PRD0122,Beef Salami Slice,Bengal Meat,SUB027,SUP019,gram,200 g,292.6,380,15.0,395.87,2023-12-16,Yes,8811414318868,Bangladesh,No,12,Medium
+PRD0123,Chicken Meat Ball,Golden Harvest,SUB027,SUP020,gram,400 g,265.2,340,15.0,354.51,2021-01-09,Yes,8813556589724,Bangladesh,No,44,Medium
+PRD0124,Potato Deshi,Deshi,SUB028,SUP035,kg,1 kg,36.9,45,0.0,49.99,2021-10-05,Yes,8871179199302,Bangladesh,No,58,High
+PRD0125,Onion Deshi,Deshi,SUB028,SUP035,kg,1 kg,69.7,85,0.0,94.84,2021-05-31,Yes,8824895182297,Bangladesh,No,22,Low
+PRD0126,Tomato Fresh,Savar Agro,SUB028,SUP029,kg,1 kg,56.0,70,0.0,77.72,2022-12-26,Yes,8819672175166,Bangladesh,No,44,High
+PRD0127,Brinjal Long,Savar Agro,SUB028,SUP029,kg,1 kg,52.0,65,0.0,71.53,2024-07-15,Yes,8897497834245,Bangladesh,No,16,Low
+PRD0128,Cauliflower,Bogura Fresh,SUB028,SUP030,pcs,1 pc,42.9,55,0.0,56.48,2022-09-09,Yes,8836236595554,Bangladesh,No,5,Low
+PRD0129,Green Chilli,Deshi,SUB028,SUP035,gram,250 g,30.0,40,0.0,43.4,2024-03-15,Yes,8855688293397,Bangladesh,Yes,10,High
+PRD0130,Carrot Fresh,Bogura Fresh,SUB028,SUP030,kg,1 kg,64.0,80,0.0,86.61,2018-02-27,Yes,8848407334943,Bangladesh,Yes,44,Medium
+PRD0131,Pumpkin Cut,Savar Agro,SUB028,SUP029,kg,1 kg,36.0,45,0.0,49.17,2024-01-17,Yes,8850649335131,Bangladesh,Yes,44,Low
+PRD0132,Banana Sagor,Deshi,SUB029,SUP035,pack,12 pcs,104.0,130,0.0,135.42,2019-06-26,Yes,8848013170578,Bangladesh,Yes,37,Medium
+PRD0133,Mango Himsagar,Rajshahi Orchard,SUB029,SUP030,kg,1 kg,140.4,180,0.0,191.99,2021-07-27,Yes,8850814937575,Bangladesh,No,26,High
+PRD0134,Guava Kazi Peyara,Deshi,SUB029,SUP035,kg,1 kg,74.1,95,0.0,98.86,2023-01-21,Yes,8851177414915,Bangladesh,No,58,High
+PRD0135,Papaya Ripe,Savar Agro,SUB029,SUP029,kg,1 kg,60.0,75,0.0,77.78,2025-03-22,Yes,8865042978701,Bangladesh,No,27,Medium
+PRD0136,Jackfruit Cut Pack,Deshi,SUB029,SUP035,gram,500 g,106.4,140,0.0,146.18,2021-05-08,Yes,8819602123735,Bangladesh,Yes,6,Low
+PRD0137,Apple Fuji Imported,Global Trade,SUB030,SUP026,kg,1 kg,243.2,320,15.0,341.2,2019-01-16,Yes,8836669490022,Malaysia,No,47,Low
+PRD0138,Orange Malta,Global Trade,SUB030,SUP026,kg,1 kg,220.4,290,15.0,307.09,2020-08-11,Yes,8830017440311,Malaysia,No,40,Low
+PRD0139,Grapes Green,Orient Overseas,SUB030,SUP027,kg,500 g,192.4,260,15.0,274.65,2021-10-01,Yes,8858537637392,Thailand,Yes,55,Low
+PRD0140,Pomegranate,Gulf Foods,SUB030,SUP028,kg,1 kg,360.0,480,15.0,516.18,2025-06-18,Yes,8836859028199,United Arab Emirates,No,29,Medium
+PRD0141,Dragon Fruit,Orient Overseas,SUB030,SUP027,pcs,1 pc,158.4,220,15.0,226.84,2023-12-30,Yes,8884594167951,Thailand,No,53,Medium
+PRD0142,Coriander Leaf Bunch,Savar Agro,SUB031,SUP029,gram,100 g,22.2,30,0.0,33.31,2022-06-04,Yes,8830992069001,Bangladesh,Yes,30,Medium
+PRD0143,Mint Leaf Pudina,Savar Agro,SUB031,SUP029,gram,100 g,25.9,35,0.0,36.64,2025-01-02,Yes,8870676102405,Bangladesh,No,8,Low
+PRD0144,Ginger Fresh,Deshi,SUB031,SUP035,gram,250 g,58.5,75,0.0,78.65,2023-06-07,Yes,8844724539885,Bangladesh,No,54,Low
+PRD0145,Garlic Deshi,Deshi,SUB031,SUP035,gram,250 g,54.6,70,0.0,76.86,2024-08-17,Yes,8859246872973,Bangladesh,No,34,Medium
+PRD0146,Anti Dandruff Shampoo,Head & Shoulders,SUB032,SUP023,ml,340 ml,416.0,520,15.0,540.02,2024-05-10,Yes,8867325175029,Bangladesh,Yes,6,Low
+PRD0147,Total Damage Care Shampoo,Sunsilk,SUB032,SUP004,ml,375 ml,384.0,480,15.0,518.16,2021-08-11,Yes,8878586676251,Bangladesh,No,46,Medium
+PRD0148,Coconut Hair Oil,Parachute,SUB032,SUP012,ml,200 ml,159.6,210,15.0,218.18,2024-07-07,Yes,8861976231781,India,Yes,50,Medium
+PRD0149,Amla Hair Oil,Kumarika,SUB032,SUP012,ml,180 ml,144.4,190,15.0,203.76,2025-04-03,Yes,8850484797913,India,No,36,Low
+PRD0150,Hair Conditioner,Dove,SUB032,SUP004,ml,180 ml,300.2,380,15.0,400.07,2018-02-17,Yes,8894861414162,Bangladesh,No,30,Medium
+PRD0151,Herbal Shampoo,Keya Seth,SUB032,SUP015,ml,200 ml,129.5,175,15.0,193.27,2023-12-29,Yes,8893243162964,Bangladesh,Yes,13,Medium
+PRD0152,Moisturizing Lotion,Vaseline,SUB033,SUP004,ml,200 ml,265.2,340,15.0,353.1,2024-03-09,Yes,8819772369478,Bangladesh,No,6,Medium
+PRD0153,Fairness Cream,Fair & Lovely,SUB033,SUP004,gram,50 g,197.6,260,15.0,271.59,2020-06-18,Yes,8873749331292,Bangladesh,Yes,49,Low
+PRD0154,Petroleum Jelly,Vaseline,SUB033,SUP004,gram,100 g,169.4,220,15.0,238.92,2025-05-25,Yes,8827564605509,Bangladesh,No,11,Low
+PRD0155,Cold Cream Winter,Nivea,SUB033,SUP023,gram,60 g,223.3,290,15.0,316.74,2020-05-06,Yes,8832549296857,Bangladesh,Yes,14,Medium
+PRD0156,Aloe Vera Gel,Keya,SUB033,SUP015,gram,100 g,129.6,180,15.0,190.76,2023-11-02,Yes,8886993182659,Bangladesh,Yes,9,High
+PRD0157,Toothpaste Strong Teeth,Pepsodent,SUB034,SUP004,gram,200 g,128.7,165,15.0,171.27,2025-01-06,Yes,8818703834791,Bangladesh,No,27,High
+PRD0158,Toothpaste Advanced,Colgate,SUB034,SUP023,gram,200 g,136.5,175,15.0,191.76,2023-01-06,Yes,8891395421210,Bangladesh,No,24,Low
+PRD0159,Toothbrush Medium Twin,Colgate,SUB034,SUP023,pack,2 pcs,68.4,95,15.0,102.96,2025-03-01,No,8835538715118,Bangladesh,Yes,31,Medium
+PRD0160,Mouthwash Fresh Mint,Listerine,SUB034,SUP023,ml,250 ml,296.4,380,15.0,401.72,2020-11-24,Yes,8821595703742,Bangladesh,No,39,High
+PRD0161,Herbal Toothpowder,Kohinoor,SUB034,SUP014,gram,100 g,45.5,65,15.0,67.97,2023-07-31,No,8834402349734,Bangladesh,Yes,20,Low
+PRD0162,Beauty Bathing Bar,Lux,SUB035,SUP004,gram,150 g,67.5,90,15.0,97.24,2018-04-27,Yes,8864211508004,Bangladesh,No,41,Low
+PRD0163,Moisturizing Soap,Dove,SUB035,SUP004,gram,100 g,98.8,130,15.0,132.7,2024-10-10,Yes,8856169928363,Bangladesh,No,20,Low
+PRD0164,Antibacterial Soap,Lifebuoy,SUB035,SUP004,gram,125 g,56.25,75,15.0,83.43,2019-05-24,Yes,8848864892140,Bangladesh,No,18,Medium
+PRD0165,Body Wash Shower Gel,Cute,SUB035,SUP015,ml,250 ml,192.4,260,15.0,275.61,2023-08-27,Yes,8812448789017,Bangladesh,No,31,Medium
+PRD0166,Talcum Powder,Tibet,SUB035,SUP014,gram,150 g,80.3,110,15.0,115.41,2020-01-15,Yes,8844667206155,Bangladesh,No,55,High
+PRD0167,Shaving Razor Twin Blade,Gillette,SUB036,SUP023,pack,3 pcs,133.2,180,15.0,195.1,2025-03-27,Yes,8866753552490,Bangladesh,Yes,40,Medium
+PRD0168,Shaving Foam,Gillette,SUB036,SUP023,ml,200 ml,327.6,420,15.0,447.47,2019-04-12,Yes,8846523781112,Bangladesh,Yes,9,Medium
+PRD0169,Beard Oil,Cute,SUB036,SUP015,ml,50 ml,168.0,240,15.0,259.71,2022-05-06,Yes,8846547912995,Bangladesh,No,54,Medium
+PRD0170,Sanitary Napkin Regular,Senora,SUB037,SUP024,pack,16 pcs,167.2,220,15.0,228.17,2023-10-29,No,8880010096944,Bangladesh,Yes,33,Low
+PRD0171,Sanitary Napkin Ultra,Whisper,SUB037,SUP023,pack,8 pcs,144.4,190,15.0,194.71,2021-04-05,Yes,8849696187841,Bangladesh,No,15,Medium
+PRD0172,Panty Liner,Joya,SUB037,SUP024,pack,20 pcs,96.2,130,15.0,136.3,2020-02-24,Yes,8825463470324,Bangladesh,Yes,26,High
+PRD0173,Detergent Powder,Surf Excel,SUB038,SUP004,gram,1 kg,262.4,320,15.0,354.91,2020-12-31,Yes,8888187073025,Bangladesh,No,45,Low
+PRD0174,Washing Powder,Wheel,SUB038,SUP004,gram,1 kg,118.9,145,15.0,154.48,2022-07-08,Yes,8844916575947,Bangladesh,Yes,16,Medium
+PRD0175,Liquid Detergent,Surf Excel,SUB038,SUP004,ml,1 L,388.8,480,15.0,501.18,2022-02-25,Yes,8879153957329,Bangladesh,No,15,Low
+PRD0176,Fabric Softener,Comfort,SUB038,SUP004,ml,800 ml,336.0,420,15.0,459.12,2024-03-26,Yes,8854323029295,Bangladesh,No,38,Medium
+PRD0177,Bar Soap Washing,Chaka,SUB038,SUP014,gram,200 g,31.2,40,15.0,41.06,2022-05-12,Yes,8856087870134,Bangladesh,No,34,High
+PRD0178,Dishwashing Bar,Vim,SUB039,SUP004,gram,250 g,41.8,55,15.0,59.23,2024-09-29,Yes,8834966155230,Bangladesh,No,22,Medium
+PRD0179,Dishwashing Liquid,Vim,SUB039,SUP004,ml,500 ml,138.6,180,15.0,194.21,2022-05-19,No,8849268907951,Bangladesh,No,30,Medium
+PRD0180,Scrub Pad Pack,Sabai,SUB039,SUP014,pack,3 pcs,42.0,60,15.0,64.7,2018-08-10,Yes,8821445388021,Bangladesh,No,49,Medium
+PRD0181,Toilet Cleaner,Harpic,SUB040,SUP013,ml,500 ml,163.8,210,15.0,228.64,2023-06-07,Yes,8882164673818,United Kingdom,Yes,22,Medium
+PRD0182,Floor Cleaner Pine,Lizol,SUB040,SUP013,ml,500 ml,202.8,260,15.0,272.13,2018-04-15,Yes,8817171616394,United Kingdom,Yes,27,Low
+PRD0183,Glass Cleaner Spray,Colin,SUB040,SUP013,ml,500 ml,182.4,240,15.0,245.85,2022-09-11,Yes,8862944607409,United Kingdom,Yes,43,High
+PRD0184,Bleaching Powder,Kohinoor,SUB040,SUP014,gram,500 g,67.5,90,15.0,99.38,2019-01-10,Yes,8844283706609,Bangladesh,No,18,Low
+PRD0185,Air Freshener Spray,Air Wick,SUB041,SUP013,ml,300 ml,288.8,380,15.0,395.44,2025-01-16,Yes,8833116065029,United Kingdom,No,56,High
+PRD0186,Room Spray Lavender,Odonil,SUB041,SUP013,ml,200 ml,192.4,260,15.0,270.9,2022-08-07,Yes,8851647621252,United Kingdom,No,33,Medium
+PRD0187,Facial Tissue Box,Fresh,SUB042,SUP006,pack,100 pcs,70.3,95,15.0,98.4,2018-03-27,Yes,8895418599678,Bangladesh,No,25,Low
+PRD0188,Toilet Tissue Roll,Bashundhara,SUB042,SUP025,pack,4 rolls,136.8,180,15.0,196.61,2021-04-25,Yes,8898733525426,Bangladesh,Yes,36,Medium
+PRD0189,Kitchen Towel Roll,Bashundhara,SUB042,SUP025,pack,2 rolls,112.5,150,15.0,153.17,2023-09-21,Yes,8845071891941,Bangladesh,No,28,Medium
+PRD0190,Wet Wipes Pack,Fresh,SUB042,SUP006,pack,80 pcs,120.45,165,15.0,173.01,2023-08-28,Yes,8895395557213,Bangladesh,No,5,Medium
+PRD0191,Mosquito Coil,ACI Aerosol,SUB043,SUP003,pack,10 pcs,51.8,70,15.0,74.68,2022-03-23,Yes,8881023027663,Bangladesh,No,43,Low
+PRD0192,Aerosol Insect Spray,ACI Aerosol,SUB043,SUP003,ml,475 ml,358.8,460,15.0,471.69,2020-04-21,Yes,8864765076356,Bangladesh,No,24,Medium
+PRD0193,Mosquito Repellent Liquid,Good Knight,SUB043,SUP013,ml,45 ml,167.2,220,15.0,227.14,2020-04-25,Yes,8859753145489,United Kingdom,Yes,32,Low
+PRD0194,Baby Diaper Pant Medium,Pampers,SUB044,SUP023,pack,42 pcs,966.0,1150,15.0,1229.68,2024-08-13,Yes,8835218933577,Bangladesh,No,22,Medium
+PRD0195,Baby Diaper Belt Large,Neocare,SUB044,SUP002,pack,30 pcs,639.6,780,15.0,859.93,2020-11-11,Yes,8837645628096,Bangladesh,Yes,44,Medium
+PRD0196,Baby Diaper Small,Savlon Baby,SUB044,SUP003,pack,48 pcs,738.7,890,15.0,967.51,2019-02-01,Yes,8847301848330,Bangladesh,Yes,45,Medium
+PRD0197,Infant Formula Stage 1,Nestle NAN,SUB045,SUP005,gram,400 g,1276.0,1450,15.0,1607.63,2019-05-13,Yes,8894810238479,Switzerland,No,26,Low
+PRD0198,Baby Cereal Rice,Cerelac,SUB045,SUP005,gram,350 g,619.2,720,15.0,735.82,2021-05-24,Yes,8882140525356,Switzerland,Yes,33,High
+PRD0199,Growing Up Milk,Lactogen,SUB045,SUP005,gram,400 g,852.6,980,15.0,1053.67,2021-01-26,Yes,8826817014674,Switzerland,Yes,40,Medium
+PRD0200,Baby Shampoo,Johnson's,SUB046,SUP023,ml,200 ml,331.8,420,15.0,443.81,2025-01-26,Yes,8874895896659,Bangladesh,No,22,Medium
+PRD0201,Baby Lotion,Johnson's,SUB046,SUP023,ml,200 ml,363.4,460,15.0,493.62,2022-04-24,Yes,8818720185435,Bangladesh,No,49,Low
+PRD0202,Baby Wipes,Savlon Baby,SUB046,SUP003,pack,80 pcs,212.8,280,15.0,309.34,2024-04-22,Yes,8851671056343,Bangladesh,No,56,High
+PRD0203,Multivitamin Tablet,Eskayef,SUB047,SUP024,pack,30 tabs,288.8,380,15.0,400.11,2022-04-18,Yes,8892019615693,Bangladesh,No,24,Medium
+PRD0204,Vitamin C Tablet,Square,SUB047,SUP002,pack,20 tabs,133.2,180,15.0,189.11,2023-08-28,Yes,8815772070641,Bangladesh,No,51,Low
+PRD0205,Calcium Supplement,Eskayef,SUB047,SUP024,pack,30 tabs,243.2,320,15.0,347.78,2020-10-10,Yes,8892061393505,Bangladesh,No,52,High
+PRD0206,Iron Folic Tablet,Square,SUB047,SUP002,pack,30 tabs,157.5,210,15.0,215.44,2019-11-15,Yes,8827468987587,Bangladesh,Yes,5,Medium
+PRD0207,Antiseptic Liquid,Savlon,SUB048,SUP003,ml,500 ml,265.2,340,15.0,368.71,2023-02-17,Yes,8853065031561,Bangladesh,No,14,Medium
+PRD0208,Adhesive Bandage,Hansaplast,SUB048,SUP023,pack,20 pcs,93.6,130,15.0,145.19,2022-08-12,Yes,8843375216531,Bangladesh,No,27,Medium
+PRD0209,Cotton Roll,Square,SUB048,SUP002,gram,100 g,66.6,90,15.0,95.45,2022-02-16,Yes,8868209968056,Bangladesh,No,34,Low
+PRD0210,Antiseptic Cream,Savlon,SUB048,SUP003,gram,30 g,80.3,110,15.0,119.02,2022-03-10,Yes,8825811953370,Bangladesh,No,22,Low
+PRD0211,Hand Sanitizer Gel,Savlon,SUB049,SUP003,ml,250 ml,140.6,190,15.0,206.36,2019-07-10,Yes,8854940911921,Bangladesh,Yes,34,Medium
+PRD0212,Surgical Mask Box,Square,SUB049,SUP002,pack,50 pcs,180.0,250,15.0,258.61,2025-02-08,Yes,8865402951318,Bangladesh,No,54,Low
+PRD0213,Handwash Liquid,Lifebuoy,SUB049,SUP004,ml,200 ml,108.75,145,15.0,149.71,2020-04-26,Yes,8856714947781,Bangladesh,Yes,19,Medium

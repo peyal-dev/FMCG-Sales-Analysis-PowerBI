@@ -1,0 +1,36 @@
+﻿Supplier_ID,Supplier_Name,Supplier_Type,Contact_Person,Phone,Email,Location_ID,Contract_Start_Date,Supplier_Rating,Lead_Time_Days,Is_Preferred,Payment_Terms_Days,Country
+SUP001,PRAN-RFL Group,Manufacturer,Sumona Das,+8801358644706,contact001@pranrfl.com.bd,LOC0023,2021-01-08,4.1,10,No,15,Bangladesh
+SUP002,Square Food & Beverage Ltd.,Manufacturer,Mim Mondal,+8801731767884,contact002@square.com.bd,LOC0024,2023-01-30,3.6,4,No,60,Bangladesh
+SUP003,ACI Limited,Manufacturer,Rumana Khatun,+8801316945946,contact003@aci.com.bd,LOC0026,2016-08-20,4.5,4,Yes,60,Bangladesh
+SUP004,Unilever Bangladesh Ltd.,Manufacturer,Rehana Biswas,+8801394731616,contact004@unilever.com.bd,LOC0007,2020-04-19,4.7,4,Yes,15,Bangladesh
+SUP005,Nestle Bangladesh PLC,Manufacturer,Kamrul Islam,+8801858265460,contact005@nestle.com.bd,LOC0006,2022-03-15,4.8,2,Yes,15,Switzerland
+SUP006,Meghna Group of Industries,Manufacturer,Tanvir Uddin,+8801723376129,contact006@meghna.com.bd,LOC0005,2024-05-22,4.4,3,Yes,30,Bangladesh
+SUP007,City Group,Manufacturer,Mim Talukder,+8801938669376,contact007@city.com.bd,LOC0011,2023-08-07,4.7,4,Yes,30,Bangladesh
+SUP008,Akij Food & Beverage Ltd.,Manufacturer,Afsana Mahmud,+8801881072440,contact008@akij.com.bd,LOC0033,2016-08-13,4.1,1,No,45,Bangladesh
+SUP009,Bombay Sweets & Co. Ltd.,Manufacturer,Habibur Rashid,+8801776560010,contact009@bombay.com.bd,LOC0022,2021-04-02,3.4,14,No,30,Bangladesh
+SUP010,Ispahani Tea Limited,Manufacturer,Sakib Siddique,+8801914147367,contact010@ispahani.com.bd,LOC0009,2018-07-10,5.0,10,Yes,15,Bangladesh
+SUP011,Abul Khair Group,Manufacturer,Mehedi Sheikh,+8801594962012,contact011@abul.com.bd,LOC0023,2018-10-09,4.8,3,Yes,60,Bangladesh
+SUP012,Marico Bangladesh Limited,Manufacturer,Afsana Ahmed,+8801333510229,contact012@marico.com.bd,LOC0044,2015-07-25,3.3,14,No,30,India
+SUP013,Reckitt Benckiser Bangladesh,Manufacturer,Sadia Akter,+8801354662936,contact013@reckitt.com.bd,LOC0044,2022-04-06,4.3,1,Yes,60,United Kingdom
+SUP014,Kohinoor Chemical Company,Manufacturer,Rubina Biswas,+8801592929767,contact014@kohinoor.com.bd,LOC0011,2023-10-08,3.5,7,No,30,Bangladesh
+SUP015,Keya Cosmetics Limited,Manufacturer,Lubna Nahar,+8801974997227,contact015@keya.com.bd,LOC0011,2022-12-24,4.3,2,Yes,60,Bangladesh
+SUP016,Olympic Industries Limited,Manufacturer,Mostafizur Howlader,+8801510440024,contact016@olympic.com.bd,LOC0039,2018-09-19,4.1,10,No,15,Bangladesh
+SUP017,Milk Vita (BMPCUL),Manufacturer,Mahjabin Bhuiyan,+8801526388316,contact017@milk.com.bd,LOC0003,2017-09-04,3.3,3,No,30,Bangladesh
+SUP018,Aarong Dairy (BRAC),Manufacturer,Samiul Ahmed,+8801366902363,contact018@aarong.com.bd,LOC0032,2015-10-14,4.9,2,Yes,60,Bangladesh
+SUP019,Bengal Meat Processing Ltd.,Manufacturer,Rubina Sultana,+8801331911051,contact019@bengal.com.bd,LOC0044,2015-07-07,4.7,2,Yes,15,Bangladesh
+SUP020,Golden Harvest Agro Industries,Manufacturer,Rehana Das,+8801628381189,contact020@golden.com.bd,LOC0048,2015-03-03,4.1,14,No,15,Bangladesh
+SUP021,Transcom Beverages Ltd.,Distributor,Tanvir Biswas,+8801380448615,contact021@transcom.com.bd,LOC0014,2020-02-29,4.6,14,Yes,30,Bangladesh
+SUP022,Abdul Monem Limited,Distributor,Jubayer Sheikh,+8801370395180,contact022@abdul.com.bd,LOC0022,2015-12-13,3.7,3,No,60,Bangladesh
+SUP023,Rahimafrooz Distribution Ltd.,Distributor,Anika Haque,+8801394924128,contact023@rahimafrooz.com.bd,LOC0013,2020-06-07,3.6,7,No,30,Bangladesh
+SUP024,Eskayef Consumer Brands,Manufacturer,Tahmid Sarkar,+8801670682953,contact024@eskayef.com.bd,LOC0026,2018-09-03,3.3,2,No,15,Bangladesh
+SUP025,Partex Star Group,Manufacturer,Rashed Gazi,+8801660979736,contact025@partex.com.bd,LOC0007,2020-05-20,5.0,14,Yes,15,Bangladesh
+SUP026,Global Trade Importers Ltd.,Importer,Nadia Rashid,+8801831331553,contact026@global.com.bd,LOC0015,2020-07-24,4.1,3,No,30,Malaysia
+SUP027,Orient Overseas Importers,Importer,Robiul Islam,+8801316074999,contact027@orient.com.bd,LOC0052,2017-03-17,3.2,14,No,60,Thailand
+SUP028,Gulf Foods Import House,Importer,Sohel Uddin,+8801740180761,contact028@gulf.com.bd,LOC0048,2022-01-27,3.5,2,No,30,United Arab Emirates
+SUP029,Savar Agro Farms,Local Farm,Sumaiya Mia,+8801629080877,contact029@savar.com.bd,LOC0044,2022-01-06,4.7,5,Yes,30,Bangladesh
+SUP030,Bogura Fresh Producers Co-op,Local Farm,Rakib Karim,+8801714263403,contact030@bogura.com.bd,LOC0022,2015-08-14,4.7,4,Yes,30,Bangladesh
+SUP031,Rangpur Krishi Supply,Local Farm,Jahangir Gazi,+8801894493082,contact031@rangpur.com.bd,LOC0025,2020-08-17,3.0,3,No,15,Bangladesh
+SUP032,Cox's Bazar Sea Catch Ltd.,Local Farm,Afsana Gazi,+8801847252397,contact032@coxs.com.bd,LOC0043,2022-09-02,3.1,3,No,60,Bangladesh
+SUP033,Kazi Farms Group,Manufacturer,Nadia Uddin,+8801435219840,contact033@kazi.com.bd,LOC0031,2015-06-10,3.2,10,No,60,Bangladesh
+SUP034,Paragon Poultry Limited,Manufacturer,Ayesha Nahar,+8801763624596,contact034@paragon.com.bd,LOC0021,2016-12-26,5.0,2,Yes,30,Bangladesh
+SUP035,Deshi Agro Distribution,Distributor,Mim Siddique,+8801991199043,contact035@deshi.com.bd,LOC0011,2018-04-19,4.4,3,Yes,30,Bangladesh

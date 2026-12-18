@@ -1,0 +1,11 @@
+﻿Category_ID,Category_Name,Department,Storage_Type,Is_Perishable,Margin_Band,Total_Sub_Categories
+CAT001,Grocery & Staples,Food,Ambient,No,Medium,6
+CAT002,Beverages,Food,Ambient,No,Medium,6
+CAT003,Snacks & Confectionery,Food,Ambient,No,Medium,5
+CAT004,Dairy & Frozen,Fresh,Chilled,Yes,Low,6
+CAT005,Meat & Fish,Fresh,Frozen,Yes,Low,4
+CAT006,Fruits & Vegetables,Fresh,Chilled,Yes,Low,4
+CAT007,Personal Care,Non-Food,Ambient,No,High,6
+CAT008,Home & Cleaning,Non-Food,Ambient,No,High,6
+CAT009,Baby Care,Non-Food,Ambient,No,High,3
+CAT010,Health & Wellness,Non-Food,Ambient,No,High,3

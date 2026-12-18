@@ -1,0 +1,58 @@
+﻿Store_ID,Store_Name,Store_Type,Location_ID,Channel,Store_Size_SqFt,Opening_Date,Store_Manager,Employee_Count,Is_Active,Operating_Region,Has_Parking,Operating_Hours
+ST001,Shwapno Gulshan Neighbourhood Store,Neighbourhood Store,LOC0001,Hybrid,678,2017-01-13,Israt Molla,106,Yes,North,Yes,09:00-21:00
+ST002,Shwapno Gulshan Express Outlet,Express Outlet,LOC0001,Retail,1239,2018-04-08,Rashed Molla,53,Yes,South,No,08:00-22:00
+ST003,Shwapno Banani Superstore,Superstore,LOC0002,Hybrid,8357,2018-12-29,Mahjabin Mahmud,102,Yes,Central,No,09:00-21:00
+ST004,Shwapno Dhanmondi Fulfillment Center,Fulfillment Center,LOC0003,Online,13418,2020-02-12,Shahriar Nahar,54,Yes,North,No,06:00-23:00
+ST005,Shwapno Uttara Neighbourhood Store,Neighbourhood Store,LOC0004,Hybrid,791,2020-05-12,Priya Jahan,102,Yes,East,No,06:00-23:00
+ST006,Shwapno Uttara Neighbourhood Store,Neighbourhood Store,LOC0004,Hybrid,619,2018-08-26,Sabrina Das,110,Yes,West,Yes,09:00-21:00
+ST007,Shwapno Mirpur Neighbourhood Store,Neighbourhood Store,LOC0005,Hybrid,550,2019-08-10,Rayhan Sultana,94,Yes,West,No,24 Hours
+ST008,Shwapno Mohammadpur Dark Store,Dark Store,LOC0006,Online,2983,2018-06-29,Iftekhar Mondal,112,Yes,North,Yes,06:00-23:00
+ST009,Shwapno Bashundhara R/A Express Outlet,Express Outlet,LOC0007,Hybrid,2284,2017-09-28,Anika Parvin,116,Yes,East,Yes,24 Hours
+ST010,Shwapno Bashundhara R/A Express Outlet,Express Outlet,LOC0007,Retail,2498,2016-05-30,Emran Haque,55,Yes,South,No,24 Hours
+ST011,Shwapno Motijheel Superstore,Superstore,LOC0008,Retail,10510,2024-08-08,Mehedi Islam,15,Yes,North,Yes,24 Hours
+ST012,Shwapno Badda Express Outlet,Express Outlet,LOC0009,Hybrid,1526,2020-03-18,Fahim Uddin,89,Yes,South,Yes,09:00-21:00
+ST013,Shwapno Badda Express Outlet,Express Outlet,LOC0009,Hybrid,1897,2020-12-24,Faisal Gazi,52,Yes,North,Yes,24 Hours
+ST014,Shwapno Khilgaon Express Outlet,Express Outlet,LOC0010,Retail,1910,2016-06-22,Robiul Das,64,Yes,Central,No,24 Hours
+ST015,Shwapno Chashara Express Outlet,Express Outlet,LOC0014,Retail,1088,2023-02-14,Israt Sarkar,11,Yes,Central,Yes,08:00-22:00
+ST016,Shwapno Chashara Wholesale Depot,Wholesale Depot,LOC0014,Retail,15141,2022-07-13,Sumaiya Sarkar,53,Yes,North,Yes,06:00-23:00
+ST017,Shwapno Agrabad Neighbourhood Store,Neighbourhood Store,LOC0020,Retail,1117,2019-06-05,Munni Das,9,Yes,West,No,09:00-21:00
+ST018,Shwapno Agrabad Dark Store,Dark Store,LOC0020,Online,3678,2021-02-19,Rumana Talukder,91,Yes,North,Yes,06:00-23:00
+ST019,Shwapno Nasirabad Superstore,Superstore,LOC0021,Hybrid,7213,2016-11-07,Nusrat Das,101,Yes,North,Yes,24 Hours
+ST020,Shwapno Khulshi Express Outlet,Express Outlet,LOC0022,Retail,1258,2017-08-23,Nazia Uddin,106,Yes,West,No,08:00-22:00
+ST021,Shwapno Khulshi Neighbourhood Store,Neighbourhood Store,LOC0022,Hybrid,606,2023-01-24,Anisur Roy,85,Yes,Central,Yes,06:00-23:00
+ST022,Shwapno Halishahar Express Outlet,Express Outlet,LOC0023,Hybrid,1535,2021-08-27,Shanta Rahman,77,Yes,North,Yes,06:00-23:00
+ST023,Shwapno Halishahar Fulfillment Center,Fulfillment Center,LOC0023,Online,28243,2022-11-07,Emran Ahmed,44,Yes,South,Yes,24 Hours
+ST024,Shwapno Khan Jahan Ali Superstore,Superstore,LOC0031,Retail,6184,2024-05-23,Tanvir Bhuiyan,44,Yes,East,Yes,06:00-23:00
+ST025,Shwapno Khan Jahan Ali Neighbourhood Store,Neighbourhood Store,LOC0031,Retail,577,2019-12-12,Israt Mia,96,Yes,South,No,24 Hours
+ST026,Shwapno Sonadanga Express Outlet,Express Outlet,LOC0032,Hybrid,964,2018-10-08,Jubayer Hossain,83,Yes,North,Yes,08:00-22:00
+ST027,Shwapno Sonadanga Superstore,Superstore,LOC0032,Retail,13791,2020-03-25,Sabbir Roy,113,Yes,East,Yes,09:00-21:00
+ST028,Shwapno Shaheb Bazar Superstore,Superstore,LOC0037,Retail,7459,2023-07-09,Munni Mondal,28,Yes,North,Yes,06:00-23:00
+ST029,Shwapno Uposhohor Express Outlet,Express Outlet,LOC0038,Retail,1126,2019-08-28,Tanvir Islam,19,Yes,West,No,08:00-22:00
+ST030,Shwapno Zindabazar Superstore,Superstore,LOC0043,Hybrid,6971,2024-08-15,Nazia Das,87,Yes,East,Yes,08:00-22:00
+ST031,Shwapno Zindabazar Neighbourhood Store,Neighbourhood Store,LOC0043,Hybrid,1100,2021-03-28,Mahjabin Parvin,62,Yes,North,No,06:00-23:00
+ST032,Shwapno Uposhohor Superstore,Superstore,LOC0044,Hybrid,10450,2025-07-07,Tania Biswas,10,Yes,East,No,06:00-23:00
+ST033,Shwapno Uposhohor Superstore,Superstore,LOC0044,Hybrid,8267,2023-10-24,Kamrul Sheikh,110,Yes,Central,Yes,09:00-21:00
+ST034,Shwapno Savar Bazar Superstore,Superstore,LOC0011,Retail,7009,2020-11-27,Munni Mia,83,Yes,West,Yes,09:00-21:00
+ST035,Shwapno Tongi Dark Store,Dark Store,LOC0012,Online,2638,2025-05-03,Tania Rashid,104,Yes,East,Yes,06:00-23:00
+ST036,Shwapno Joydebpur Superstore,Superstore,LOC0013,Hybrid,6222,2017-03-19,Anika Ahmed,71,Yes,East,No,08:00-22:00
+ST037,Shwapno Fatullah Neighbourhood Store,Neighbourhood Store,LOC0015,Retail,453,2017-03-25,Rehana Rahman,69,Yes,North,Yes,09:00-21:00
+ST038,Shwapno Pahartali Superstore,Superstore,LOC0024,Hybrid,10874,2025-03-15,Jannatul Ahmed,26,Yes,South,No,06:00-23:00
+ST039,Shwapno Kolatoli Superstore,Superstore,LOC0025,Retail,10330,2019-01-20,Sabbir Karim,70,Yes,Central,No,09:00-21:00
+ST040,Shwapno Kandirpar Dark Store,Dark Store,LOC0026,Online,3103,2019-09-24,Shirin Ahmed,120,Yes,Central,No,24 Hours
+ST041,Shwapno Jashore Sadar Wholesale Depot,Wholesale Depot,LOC0033,Retail,13380,2018-08-02,Ariful Hossain,62,Yes,East,Yes,09:00-21:00
+ST042,Shwapno Bogura Sadar Express Outlet,Express Outlet,LOC0039,Retail,1177,2018-01-26,Jannatul Chowdhury,94,Yes,East,No,08:00-22:00
+ST043,Shwapno Barishal Sadar Express Outlet,Express Outlet,LOC0048,Hybrid,1149,2021-01-03,Rumana Talukder,25,Yes,West,Yes,06:00-23:00
+ST044,Shwapno Rangpur Sadar Express Outlet,Express Outlet,LOC0052,Retail,1844,2017-02-19,Ritu Begum,102,Yes,South,Yes,24 Hours
+ST045,Shwapno Mymensingh Sadar Superstore,Superstore,LOC0057,Retail,7529,2024-08-22,Naimur Sarkar,18,Yes,North,No,24 Hours
+ST046,Shwapno Maijdee Neighbourhood Store,Neighbourhood Store,LOC0027,Retail,743,2021-08-11,Sabrina Hossain,80,Yes,Central,No,06:00-23:00
+ST047,Shwapno Feni Sadar Express Outlet,Express Outlet,LOC0028,Hybrid,972,2019-09-22,Tahmid Hossain,38,Yes,North,Yes,08:00-22:00
+ST048,Shwapno Satkhira Sadar Neighbourhood Store,Neighbourhood Store,LOC0035,Retail,1106,2022-06-05,Mariam Jahan,76,No,South,No,24 Hours
+ST049,Shwapno Sirajganj Sadar Superstore,Superstore,LOC0041,Retail,8928,2016-05-11,Robiul Kabir,70,Yes,North,Yes,24 Hours
+ST050,Shwapno Sreemangal Express Outlet,Express Outlet,LOC0045,Retail,1378,2016-04-02,Sakib Rahman,110,Yes,Central,Yes,06:00-23:00
+ST051,Shwapno Habiganj Sadar Superstore,Superstore,LOC0046,Hybrid,9977,2020-07-09,Faisal Gazi,13,Yes,West,No,09:00-21:00
+ST052,Shwapno Sunamganj Sadar Superstore,Superstore,LOC0047,Retail,7057,2024-01-07,Mahjabin Kabir,104,Yes,West,Yes,24 Hours
+ST053,Shwapno Bhola Sadar Wholesale Depot,Wholesale Depot,LOC0050,Hybrid,11169,2019-02-28,Nazia Mia,118,No,Central,Yes,09:00-21:00
+ST054,Shwapno Dinajpur Sadar Express Outlet,Express Outlet,LOC0053,Hybrid,1225,2016-08-04,Rayhan Mahmud,88,No,Central,Yes,08:00-22:00
+ST055,Shwapno Saidpur Superstore,Superstore,LOC0054,Hybrid,9861,2020-07-30,Asif Sultana,63,Yes,West,Yes,06:00-23:00
+ST056,Shwapno Jamalpur Sadar Superstore,Superstore,LOC0058,Hybrid,11272,2021-02-05,Rafiqul Jahan,20,Yes,East,No,06:00-23:00
+ST057,Shwapno Netrokona Sadar Neighbourhood Store,Neighbourhood Store,LOC0059,Retail,428,2019-05-25,Zahidul Haque,10,Yes,Central,No,09:00-21:00

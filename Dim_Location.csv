@@ -1,0 +1,61 @@
+﻿Location_ID,Division,District,City,Area,Postal_Code,Region_Type,Sales_Zone,Latitude,Longitude
+LOC0001,Dhaka,Dhaka,Dhaka,Gulshan,1212,Urban,Dhaka Zone,23.7925,90.4078
+LOC0002,Dhaka,Dhaka,Dhaka,Banani,1213,Urban,Dhaka Zone,23.7936,90.4066
+LOC0003,Dhaka,Dhaka,Dhaka,Dhanmondi,1205,Urban,Dhaka Zone,23.7461,90.3742
+LOC0004,Dhaka,Dhaka,Dhaka,Uttara,1230,Urban,Dhaka Zone,23.8759,90.3795
+LOC0005,Dhaka,Dhaka,Dhaka,Mirpur,1216,Urban,Dhaka Zone,23.8223,90.3654
+LOC0006,Dhaka,Dhaka,Dhaka,Mohammadpur,1207,Urban,Dhaka Zone,23.7639,90.3589
+LOC0007,Dhaka,Dhaka,Dhaka,Bashundhara R/A,1229,Urban,Dhaka Zone,23.8199,90.4265
+LOC0008,Dhaka,Dhaka,Dhaka,Motijheel,1000,Urban,Dhaka Zone,23.733,90.4172
+LOC0009,Dhaka,Dhaka,Dhaka,Badda,1212,Urban,Dhaka Zone,23.7806,90.4256
+LOC0010,Dhaka,Dhaka,Dhaka,Khilgaon,1219,Urban,Dhaka Zone,23.75,90.4258
+LOC0011,Dhaka,Dhaka,Savar,Savar Bazar,1340,Suburban,Dhaka Zone,23.8583,90.2667
+LOC0012,Dhaka,Gazipur,Gazipur,Tongi,1710,Suburban,Dhaka Zone,23.8918,90.4064
+LOC0013,Dhaka,Gazipur,Gazipur,Joydebpur,1700,Suburban,Dhaka Zone,23.9999,90.4203
+LOC0014,Dhaka,Narayanganj,Narayanganj,Chashara,1400,Urban,Dhaka Zone,23.6238,90.499
+LOC0015,Dhaka,Narayanganj,Narayanganj,Fatullah,1420,Suburban,Dhaka Zone,23.6417,90.4869
+LOC0016,Dhaka,Tangail,Tangail,Tangail Sadar,1900,Suburban,Dhaka Zone,24.2513,89.9167
+LOC0017,Dhaka,Manikganj,Manikganj,Manikganj Sadar,1800,Rural,Dhaka Zone,23.8617,90.0003
+LOC0018,Dhaka,Kishoreganj,Kishoreganj,Kishoreganj Sadar,2300,Rural,Dhaka Zone,24.4449,90.7766
+LOC0019,Dhaka,Faridpur,Faridpur,Faridpur Sadar,7800,Rural,Dhaka Zone,23.607,89.8429
+LOC0020,Chattogram,Chattogram,Chattogram,Agrabad,4100,Urban,Chattogram Zone,22.3268,91.8078
+LOC0021,Chattogram,Chattogram,Chattogram,Nasirabad,4000,Urban,Chattogram Zone,22.3667,91.8167
+LOC0022,Chattogram,Chattogram,Chattogram,Khulshi,4225,Urban,Chattogram Zone,22.3609,91.8093
+LOC0023,Chattogram,Chattogram,Chattogram,Halishahar,4216,Urban,Chattogram Zone,22.321,91.7757
+LOC0024,Chattogram,Chattogram,Chattogram,Pahartali,4202,Suburban,Chattogram Zone,22.3717,91.7833
+LOC0025,Chattogram,Cox's Bazar,Cox's Bazar,Kolatoli,4700,Suburban,Chattogram Zone,21.4272,92.0058
+LOC0026,Chattogram,Cumilla,Cumilla,Kandirpar,3500,Suburban,Chattogram Zone,23.4607,91.1809
+LOC0027,Chattogram,Noakhali,Noakhali,Maijdee,3800,Rural,Chattogram Zone,22.8696,91.0995
+LOC0028,Chattogram,Feni,Feni,Feni Sadar,3900,Rural,Chattogram Zone,23.0159,91.3976
+LOC0029,Chattogram,Brahmanbaria,Brahmanbaria,B.Baria Sadar,3400,Rural,Chattogram Zone,23.9571,91.1119
+LOC0030,Chattogram,Chandpur,Chandpur,Chandpur Sadar,3600,Rural,Chattogram Zone,23.2333,90.6667
+LOC0031,Khulna,Khulna,Khulna,Khan Jahan Ali,9100,Urban,Khulna Zone,22.8456,89.5403
+LOC0032,Khulna,Khulna,Khulna,Sonadanga,9000,Urban,Khulna Zone,22.8103,89.545
+LOC0033,Khulna,Jashore,Jashore,Jashore Sadar,7400,Suburban,Khulna Zone,23.1667,89.2081
+LOC0034,Khulna,Kushtia,Kushtia,Kushtia Sadar,7000,Rural,Khulna Zone,23.9013,89.1206
+LOC0035,Khulna,Satkhira,Satkhira,Satkhira Sadar,9400,Rural,Khulna Zone,22.7185,89.0705
+LOC0036,Khulna,Bagerhat,Bagerhat,Bagerhat Sadar,9300,Rural,Khulna Zone,22.6516,89.7859
+LOC0037,Rajshahi,Rajshahi,Rajshahi,Shaheb Bazar,6100,Urban,Rajshahi Zone,24.3745,88.6042
+LOC0038,Rajshahi,Rajshahi,Rajshahi,Uposhohor,6202,Urban,Rajshahi Zone,24.3636,88.6241
+LOC0039,Rajshahi,Bogura,Bogura,Bogura Sadar,5800,Suburban,Rajshahi Zone,24.8465,89.3773
+LOC0040,Rajshahi,Pabna,Pabna,Pabna Sadar,6600,Rural,Rajshahi Zone,24.0064,89.2372
+LOC0041,Rajshahi,Sirajganj,Sirajganj,Sirajganj Sadar,6700,Rural,Rajshahi Zone,24.4534,89.7007
+LOC0042,Rajshahi,Naogaon,Naogaon,Naogaon Sadar,6500,Rural,Rajshahi Zone,24.7936,88.9318
+LOC0043,Sylhet,Sylhet,Sylhet,Zindabazar,3100,Urban,Sylhet Zone,24.8949,91.8687
+LOC0044,Sylhet,Sylhet,Sylhet,Uposhohor,3103,Urban,Sylhet Zone,24.8898,91.8807
+LOC0045,Sylhet,Moulvibazar,Moulvibazar,Sreemangal,3210,Rural,Sylhet Zone,24.3065,91.7296
+LOC0046,Sylhet,Habiganj,Habiganj,Habiganj Sadar,3300,Rural,Sylhet Zone,24.3745,91.4155
+LOC0047,Sylhet,Sunamganj,Sunamganj,Sunamganj Sadar,3000,Rural,Sylhet Zone,25.0658,91.395
+LOC0048,Barishal,Barishal,Barishal,Barishal Sadar,8200,Suburban,Barishal Zone,22.701,90.3535
+LOC0049,Barishal,Patuakhali,Patuakhali,Patuakhali Sadar,8600,Rural,Barishal Zone,22.3596,90.3299
+LOC0050,Barishal,Bhola,Bhola,Bhola Sadar,8300,Rural,Barishal Zone,22.6859,90.6482
+LOC0051,Barishal,Pirojpur,Pirojpur,Pirojpur Sadar,8500,Rural,Barishal Zone,22.5841,89.972
+LOC0052,Rangpur,Rangpur,Rangpur,Rangpur Sadar,5400,Suburban,Rangpur Zone,25.7439,89.2752
+LOC0053,Rangpur,Dinajpur,Dinajpur,Dinajpur Sadar,5200,Rural,Rangpur Zone,25.6217,88.6354
+LOC0054,Rangpur,Nilphamari,Nilphamari,Saidpur,5310,Rural,Rangpur Zone,25.7776,88.8919
+LOC0055,Rangpur,Kurigram,Kurigram,Kurigram Sadar,5600,Rural,Rangpur Zone,25.8054,89.6362
+LOC0056,Rangpur,Thakurgaon,Thakurgaon,Thakurgaon Sadar,5100,Rural,Rangpur Zone,26.0337,88.4616
+LOC0057,Mymensingh,Mymensingh,Mymensingh,Mymensingh Sadar,2200,Suburban,Mymensingh Zone,24.7471,90.4203
+LOC0058,Mymensingh,Jamalpur,Jamalpur,Jamalpur Sadar,2000,Rural,Mymensingh Zone,24.9375,89.9372
+LOC0059,Mymensingh,Netrokona,Netrokona,Netrokona Sadar,2400,Rural,Mymensingh Zone,24.8103,90.7279
+LOC0060,Mymensingh,Sherpur,Sherpur,Sherpur Sadar,2100,Rural,Mymensingh Zone,25.0205,90.0153

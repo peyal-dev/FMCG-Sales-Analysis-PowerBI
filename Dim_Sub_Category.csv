@@ -1,0 +1,50 @@
+﻿Sub_Category_ID,Sub_Category_Name,Category_ID,Avg_Shelf_Life_Days,Turnover_Class,ABC_Class
+SUB001,Rice & Atta,CAT001,365,Medium,B
+SUB002,Edible Oil,CAT001,540,Slow,B
+SUB003,Pulses & Lentils,CAT001,365,Medium,C
+SUB004,Sugar & Salt,CAT001,730,Slow,C
+SUB005,Spices & Masala,CAT001,540,Slow,A
+SUB006,Flour & Semolina,CAT001,270,Medium,B
+SUB007,Carbonated Drinks,CAT002,270,Medium,C
+SUB008,Juice & Drinks,CAT002,240,Medium,B
+SUB009,Tea,CAT002,730,Slow,C
+SUB010,Coffee,CAT002,730,Slow,A
+SUB011,Drinking Water,CAT002,365,Medium,B
+SUB012,Energy Drinks,CAT002,300,Medium,A
+SUB013,Biscuits & Cookies,CAT003,180,Medium,A
+SUB014,Chips & Crisps,CAT003,150,Medium,A
+SUB015,Chocolate & Candy,CAT003,240,Medium,C
+SUB016,Noodles & Pasta,CAT003,300,Medium,A
+SUB017,Nuts & Dry Fruits,CAT003,180,Medium,C
+SUB018,Milk & Cream,CAT004,7,Fast,B
+SUB019,Yogurt & Dessert,CAT004,14,Fast,B
+SUB020,Cheese & Butter,CAT004,90,Medium,A
+SUB021,Ice Cream,CAT004,180,Medium,A
+SUB022,Frozen Snacks,CAT004,180,Medium,C
+SUB023,Eggs,CAT004,21,Fast,A
+SUB024,Chicken & Poultry,CAT005,5,Fast,C
+SUB025,Beef & Mutton,CAT005,5,Fast,B
+SUB026,Fish & Seafood,CAT005,3,Fast,A
+SUB027,Processed Meat,CAT005,60,Medium,B
+SUB028,Local Vegetables,CAT006,5,Fast,C
+SUB029,Local Fruits,CAT006,6,Fast,A
+SUB030,Imported Fruits,CAT006,12,Fast,B
+SUB031,Herbs & Seasonings,CAT006,4,Fast,A
+SUB032,Hair Care,CAT007,900,Slow,A
+SUB033,Skin Care,CAT007,900,Slow,B
+SUB034,Oral Care,CAT007,900,Slow,B
+SUB035,Bath & Body,CAT007,900,Slow,C
+SUB036,Shaving & Grooming,CAT007,900,Slow,C
+SUB037,Feminine Care,CAT007,900,Slow,B
+SUB038,Laundry Detergent,CAT008,900,Slow,B
+SUB039,Dishwashing,CAT008,900,Slow,C
+SUB040,Floor & Toilet Cleaner,CAT008,900,Slow,C
+SUB041,Air Freshener,CAT008,720,Slow,B
+SUB042,Tissue & Napkin,CAT008,1095,Slow,A
+SUB043,Insect Repellent,CAT008,900,Slow,B
+SUB044,Baby Diapers,CAT009,730,Slow,B
+SUB045,Baby Food,CAT009,365,Medium,C
+SUB046,Baby Toiletries,CAT009,730,Slow,A
+SUB047,Vitamins & Supplements,CAT010,730,Slow,B
+SUB048,First Aid,CAT010,900,Slow,A
+SUB049,Sanitizer & Mask,CAT010,730,Slow,B

@@ -1,0 +1,67 @@
+﻿Promotion_ID,Promotion_Name,Promotion_Type,Discount_Percent,Start_Date,End_Date,Applicable_Channel,Min_Order_Value_BDT,Campaign_Owner,Campaign_Group,Is_Mega_Deal,Promotion_Status
+PROM0000,No Promotion,None,0.0,2022-01-01,2026-12-31,All,0,None,Baseline,No,Completed
+PROM0001,Ramadan Bazar 2022,Percentage Discount,18.5,2022-03-01,2022-04-15,In-Store,2000,Retail Operations,Ramadan Campaign,No,Completed
+PROM0002,Eid-ul-Fitr Mega Sale 2022,Loyalty Points Multiplier,10.5,2022-04-01,2022-04-25,All,1000,Category Management,Eid-ul-Fitr Campaign,No,Completed
+PROM0003,Eid-ul-Adha Offer 2022,Percentage Discount,30.5,2022-06-01,2022-06-25,All,1000,Customer Loyalty,Eid-ul-Adha Campaign,Yes,Completed
+PROM0004,Pohela Boishakh Utsab 2022,Bundle Offer,30,2022-04-08,2022-04-20,All,500,Retail Operations,Pohela Campaign,Yes,Completed
+PROM0005,Winter Warmth Deal 2022,Clearance,5.5,2022-12-01,2023-01-20,All,0,Brand Partnership,Winter Campaign,No,Completed
+PROM0006,Monsoon Saver 2022,Flash Sale,12,2022-07-01,2022-08-15,Online,0,Trade Marketing,Monsoon Campaign,No,Completed
+PROM0007,Victory Day Special 2022,Loyalty Points Multiplier,20.5,2022-12-10,2022-12-20,In-Store,2000,Trade Marketing,Victory Campaign,Yes,Completed
+PROM0008,Independence Day Offer 2022,Bundle Offer,5.5,2022-03-20,2022-03-30,All,2000,Trade Marketing,Independence Campaign,No,Completed
+PROM0009,Back to School 2022,Buy One Get One,25,2022-01-01,2022-01-25,In-Store,1000,Customer Loyalty,Back Campaign,Yes,Completed
+PROM0010,Puja Special 2022,Cashback,5.5,2022-10-01,2022-10-20,All,2000,Trade Marketing,Puja Campaign,No,Completed
+PROM0011,Payday Flash Sale 2022,Buy One Get One,18,2022-05-01,2022-05-10,Online,800,Trade Marketing,Payday Campaign,No,Completed
+PROM0012,Anniversary Carnival 2022,Loyalty Points Multiplier,18,2022-09-01,2022-09-20,Online,800,Retail Operations,Anniversary Campaign,No,Completed
+PROM0013,Double Digit Day 2022,Percentage Discount,25,2022-11-10,2022-11-15,Online,0,Retail Operations,Double Campaign,Yes,Completed
+PROM0014,Fresh Fest 2022,Cashback,12,2022-02-01,2022-02-20,In-Store,0,Trade Marketing,Fresh Campaign,No,Completed
+PROM0015,Ramadan Bazar 2023,Buy One Get One,20,2023-03-01,2023-04-15,Online,500,E-Commerce Team,Ramadan Campaign,Yes,Completed
+PROM0016,Eid-ul-Fitr Mega Sale 2023,Buy One Get One,30,2023-04-01,2023-04-25,In-Store,2000,Customer Loyalty,Eid-ul-Fitr Campaign,Yes,Completed
+PROM0017,Eid-ul-Adha Offer 2023,Bundle Offer,20,2023-06-01,2023-06-25,All,2000,E-Commerce Team,Eid-ul-Adha Campaign,Yes,Completed
+PROM0018,Pohela Boishakh Utsab 2023,Bundle Offer,18,2023-04-08,2023-04-20,In-Store,2000,Category Management,Pohela Campaign,No,Completed
+PROM0019,Winter Warmth Deal 2023,Loyalty Points Multiplier,15.5,2023-12-01,2024-01-20,In-Store,0,Trade Marketing,Winter Campaign,No,Completed
+PROM0020,Monsoon Saver 2023,Loyalty Points Multiplier,30.5,2023-07-01,2023-08-15,All,800,Trade Marketing,Monsoon Campaign,Yes,Completed
+PROM0021,Victory Day Special 2023,Buy One Get One,20,2023-12-10,2023-12-20,All,1000,E-Commerce Team,Victory Campaign,Yes,Completed
+PROM0022,Independence Day Offer 2023,Free Delivery,20,2023-03-20,2023-03-30,All,1500,E-Commerce Team,Independence Campaign,Yes,Completed
+PROM0023,Back to School 2023,Cashback,5.5,2023-01-01,2023-01-25,In-Store,1500,Retail Operations,Back Campaign,No,Completed
+PROM0024,Puja Special 2023,Loyalty Points Multiplier,25,2023-10-01,2023-10-20,All,1000,Category Management,Puja Campaign,Yes,Completed
+PROM0025,Payday Flash Sale 2023,Cashback,5,2023-05-01,2023-05-10,Online,500,E-Commerce Team,Payday Campaign,No,Completed
+PROM0026,Anniversary Carnival 2023,Clearance,18,2023-09-01,2023-09-20,Online,2000,Trade Marketing,Anniversary Campaign,No,Completed
+PROM0027,Double Digit Day 2023,Buy One Get One,15.5,2023-11-10,2023-11-15,In-Store,1500,E-Commerce Team,Double Campaign,No,Completed
+PROM0028,Fresh Fest 2023,Flash Sale,12.5,2023-02-01,2023-02-20,In-Store,1500,Trade Marketing,Fresh Campaign,No,Completed
+PROM0029,Ramadan Bazar 2024,Percentage Discount,25,2024-03-01,2024-04-15,All,1000,E-Commerce Team,Ramadan Campaign,Yes,Completed
+PROM0030,Eid-ul-Fitr Mega Sale 2024,Buy One Get One,15.5,2024-04-01,2024-04-25,All,1500,Trade Marketing,Eid-ul-Fitr Campaign,No,Completed
+PROM0031,Eid-ul-Adha Offer 2024,Buy One Get One,15.5,2024-06-01,2024-06-25,All,0,Trade Marketing,Eid-ul-Adha Campaign,No,Completed
+PROM0032,Pohela Boishakh Utsab 2024,Free Delivery,30,2024-04-08,2024-04-20,In-Store,800,E-Commerce Team,Pohela Campaign,Yes,Completed
+PROM0033,Winter Warmth Deal 2024,Free Delivery,7,2024-12-01,2025-01-20,In-Store,0,E-Commerce Team,Winter Campaign,No,Completed
+PROM0034,Monsoon Saver 2024,Bundle Offer,25,2024-07-01,2024-08-15,In-Store,1500,Retail Operations,Monsoon Campaign,Yes,Completed
+PROM0035,Victory Day Special 2024,Free Delivery,18,2024-12-10,2024-12-20,In-Store,0,Category Management,Victory Campaign,No,Completed
+PROM0036,Independence Day Offer 2024,Bundle Offer,7,2024-03-20,2024-03-30,All,0,Trade Marketing,Independence Campaign,No,Completed
+PROM0037,Back to School 2024,Clearance,12.5,2024-01-01,2024-01-25,In-Store,1000,E-Commerce Team,Back Campaign,No,Completed
+PROM0038,Puja Special 2024,Flash Sale,15.5,2024-10-01,2024-10-20,All,2000,E-Commerce Team,Puja Campaign,No,Completed
+PROM0039,Payday Flash Sale 2024,Cashback,25.5,2024-05-01,2024-05-10,All,500,Customer Loyalty,Payday Campaign,Yes,Completed
+PROM0040,Anniversary Carnival 2024,Flash Sale,15.5,2024-09-01,2024-09-20,Online,800,Customer Loyalty,Anniversary Campaign,No,Completed
+PROM0041,Double Digit Day 2024,Flash Sale,10,2024-11-10,2024-11-15,Online,1000,Category Management,Double Campaign,No,Completed
+PROM0042,Fresh Fest 2024,Buy One Get One,15,2024-02-01,2024-02-20,In-Store,800,Retail Operations,Fresh Campaign,No,Completed
+PROM0043,Ramadan Bazar 2025,Flash Sale,25.5,2025-03-01,2025-04-15,Online,1000,Customer Loyalty,Ramadan Campaign,Yes,Completed
+PROM0044,Eid-ul-Fitr Mega Sale 2025,Percentage Discount,30,2025-04-01,2025-04-25,In-Store,500,Customer Loyalty,Eid-ul-Fitr Campaign,Yes,Completed
+PROM0045,Eid-ul-Adha Offer 2025,Loyalty Points Multiplier,12,2025-06-01,2025-06-25,Online,1000,Retail Operations,Eid-ul-Adha Campaign,No,Completed
+PROM0046,Pohela Boishakh Utsab 2025,Percentage Discount,30,2025-04-08,2025-04-20,Online,0,Retail Operations,Pohela Campaign,Yes,Completed
+PROM0047,Winter Warmth Deal 2025,Flash Sale,25,2025-12-01,2026-01-20,In-Store,1500,Trade Marketing,Winter Campaign,Yes,Completed
+PROM0048,Monsoon Saver 2025,Bundle Offer,7,2025-07-01,2025-08-15,All,1500,Category Management,Monsoon Campaign,No,Completed
+PROM0049,Victory Day Special 2025,Clearance,7,2025-12-10,2025-12-20,Online,800,Trade Marketing,Victory Campaign,No,Completed
+PROM0050,Independence Day Offer 2025,Percentage Discount,18.5,2025-03-20,2025-03-30,All,800,E-Commerce Team,Independence Campaign,No,Completed
+PROM0051,Back to School 2025,Free Delivery,25.5,2025-01-01,2025-01-25,All,0,E-Commerce Team,Back Campaign,Yes,Completed
+PROM0052,Puja Special 2025,Flash Sale,5,2025-10-01,2025-10-20,In-Store,0,Brand Partnership,Puja Campaign,No,Completed
+PROM0053,Payday Flash Sale 2025,Bundle Offer,15.5,2025-05-01,2025-05-10,Online,2000,E-Commerce Team,Payday Campaign,No,Completed
+PROM0054,Anniversary Carnival 2025,Free Delivery,12,2025-09-01,2025-09-20,All,1000,Trade Marketing,Anniversary Campaign,No,Completed
+PROM0055,Double Digit Day 2025,Flash Sale,25,2025-11-10,2025-11-15,All,1000,Brand Partnership,Double Campaign,Yes,Completed
+PROM0056,Fresh Fest 2025,Bundle Offer,10,2025-02-01,2025-02-20,Online,1000,Brand Partnership,Fresh Campaign,No,Completed
+PROM0057,Ramadan Bazar 2026,Clearance,12,2026-03-01,2026-04-15,All,1000,E-Commerce Team,Ramadan Campaign,No,Completed
+PROM0058,Eid-ul-Fitr Mega Sale 2026,Clearance,25,2026-04-01,2026-04-25,All,1000,E-Commerce Team,Eid-ul-Fitr Campaign,Yes,Completed
+PROM0059,Eid-ul-Adha Offer 2026,Cashback,20,2026-06-01,2026-06-25,Online,0,Retail Operations,Eid-ul-Adha Campaign,Yes,Completed
+PROM0060,Pohela Boishakh Utsab 2026,Cashback,5.5,2026-04-08,2026-04-20,All,1500,Category Management,Pohela Campaign,No,Completed
+PROM0061,Monsoon Saver 2026,Bundle Offer,15,2026-07-01,2026-08-15,In-Store,0,Category Management,Monsoon Campaign,No,Completed
+PROM0062,Independence Day Offer 2026,Cashback,7,2026-03-20,2026-03-30,Online,500,Customer Loyalty,Independence Campaign,No,Completed
+PROM0063,Back to School 2026,Buy One Get One,5.5,2026-01-01,2026-01-25,All,1000,Brand Partnership,Back Campaign,No,Completed
+PROM0064,Payday Flash Sale 2026,Flash Sale,30.5,2026-05-01,2026-05-10,All,1000,Brand Partnership,Payday Campaign,Yes,Completed
+PROM0065,Fresh Fest 2026,Clearance,12,2026-02-01,2026-02-20,All,0,Trade Marketing,Fresh Campaign,No,Completed
